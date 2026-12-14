@@ -65,7 +65,7 @@ reviews = [
     "Would love a dark mode option.",
     "meh",
 ]
-
-for r in reviews:
-    review = extract(r)
-    print(f"{review.category}|{review.severity}|{review.summary}")
+if __name__ == "__main__":
+    for r in reviews:
+        review = extract(r)
+        print(f"{review.category}|{review.severity}|{review.summary}")

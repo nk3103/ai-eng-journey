@@ -1,0 +1,97 @@
+[
+  {
+    "review": "Ridiculous This app keeps saying it can't be updated for some reason yet I can't access my Gmail account anymore because this app isn't updated. Seems like a conflict that shouldn't even be on my radar!?!?!?!?",
+    "star": 1,
+    "expected": "bug"
+  },
+  {
+    "review": "Insufficient items to beat the boss Goo. It's like you buffed Goo x10 are u mad fam??? You have like a 10% chance of starting a game where you'll beat the Goo",
+    "star": 1,
+    "expected": "other"
+  },
+  {
+    "review": "Best firewall but crash srveral per day. Unusable!",
+    "star": 1,
+    "expected": "bug"
+  },
+  {
+    "review": "Needs to have a tutorial to get games How do you get games",
+    "star": 1,
+    "expected": "feature_request"
+  },
+  {
+    "review": "Only missing make to voice calling Telegram app have all the feature only missing make to voice calling But telegram said that we are enable if we see significent demend in the future   But Today all telegram users are told to telegram team now you should be enable voice calling feature beacuse it is must need to everyone i hope you understand and Give new year gift with release voice calling",
+    "star": 1,
+    "expected": "feature_request"
+  },
+  {
+    "review": "I don't use it and already turned off it but it's still insist to ask to update. Malware !",
+    "star": 1,
+    "expected": "other"
+  },
+  {
+    "review": "Problems syncing with multiples email and game accounts",
+    "star": 2,
+    "expected": "bug"
+  },
+  {
+    "review": "Google play service Is too slow and it needs to be updated",
+    "star": 1,
+    "expected": "bug"
+  },
+  {
+    "review": "Stupid emutator This is the noob and stupid emulator i ever seen. It can only play pokemon daimond and can not play our own rom",
+    "star": 1,
+    "expected": "bug"
+  },
+  {
+    "review": "Won't load games I loaded Curse of Monkey Island and was only able to play it once and the emulator refuses to play the game again  even after uninstalling/reinstalling both the game and emulator",
+    "star": 3,
+    "expected": "bug"
+  },
+  {
+    "review": "Images upload problem Its not letting me upload the images. Try again option is bothering me way too much.",
+    "star": 3,
+    "expected": "bug"
+  },
+  {
+    "review": "Its ok but it take more space in my phone",
+    "star": 3,
+    "expected": "other"
+  },
+  {
+    "review": "A few key apps are missing Love the look  and applaud the developer but there are a few popular apps not here. Such as inbox  clash of clans  and gallery app? That last one was strange to me due to it being a stock app. Hope to see those and a few not added. Keep it up!",
+    "star": 3,
+    "expected": "feature_request"
+  },
+  {
+    "review": "Invalid qt Track@way  please fix if possible",
+    "star": 3,
+    "expected": "bug"
+  },
+  {
+    "review": "Perfect Just confused with how the armor set option works",
+    "star": 5,
+    "expected": "praise"
+  },
+  {
+    "review": "Great but.... I love this app and the puzzles  but recently I've come across one that had a number in two of the answers. My android has only a letter keyboard in-app  so I can't finish the puzzle! Fix this problem and my rating goes back up to 5 stars.",
+    "star": 4,
+    "expected": "bug"
+  },
+  {
+    "review": "Addictive I'm always play it every single time  it is good game  not the best  and there some enemies that really strong(not the boss) piranha and wraith  I hate those enemies",
+    "star": 5,
+    "expected": "praise"
+  },
+  {
+    "review": "Best SRS (Spaced Repetition Software) app. Bad reviews probably didn't get that the app doesn't include any ready-made flashcard deck  so the shared decks are made by users (that's why some may contain errors). There are great shared decks though (at least for japanese I've found great ones)  and in any case the best way to use this app would be to make your own flashcards.",
+    "star": 5,
+    "expected": "praise"
+  },
+  {
+    "review": "Excellent tool for managing your life Bad habits die hard? Not anymore with this app  which helps as a reminder of the good/bad habits you want to develop/eradicate. It is simple enough that you can easily set up everything  but immensely powerful. The CSV export tool is the icing on the cake",
+    "star": 5,
+    "expected": "praise"
+  }
+]
